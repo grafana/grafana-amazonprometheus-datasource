@@ -2238,7 +2238,7 @@
     ]
   },
   "timezone": "browser",
-  "title": "Amazon Managed Service for Prometheus - Query Insights",
+  "title": "AMP Query Insights",
   "id": null,
   "uid": "amp-query-insights"
 }

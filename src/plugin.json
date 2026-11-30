@@ -95,7 +95,7 @@
     },
     {
       "type": "dashboard",
-      "name": "Amazon Managed Service for Prometheus - Query Insights",
+      "name": "AMP Query Insights",
       "path": "dashboards/amp_query_insights.json"
     }
   ],

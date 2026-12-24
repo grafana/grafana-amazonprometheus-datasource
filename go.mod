@@ -1,6 +1,6 @@
 module github.com/grafana/grafana-amazonprometheus-datasource
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/grafana/dsconfig/schema v0.0.14
